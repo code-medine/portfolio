@@ -1424,5 +1424,57 @@
       }, 5000);
     });
   </script>
+  <!-- İLETİŞİM BÖLÜMÜ VE FORMSPREE BAĞLANTISI -->
+    <section class="section" id="iletisim">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">İletişime geçin</div>
+          <h2>Benimle <span class="text-mint">İletişim Kurun</span></h2>
+          <p class="section-intro">
+            Projeleriniz, iş birliği teklifleriniz veya sorularınız için aşağıdaki formu doldurarak bana ulaşabilirsiniz.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-copy reveal">
+            <p>
+              Yazılım dünyasındaki çalışmalarımdan haberdar olmak veya projelerim hakkında konuşmak için sosyal medya hesaplarımdan da bana erişebilirsiniz.
+            </p>
+
+            <div class="social-links">
+              <a href="https://github.com/code-medine" target="_blank" class="social-link">
+                <span>GitHub Portfolyo</span>
+                <span>↗</span>
+              </a>
+              <a href="https://code-medine.github.io/portfolio/" target="_blank" class="social-link">
+                <span>Canlı Web Sitesi</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+
+          <form action="https://formspree.io/f/xeagglao" method="POST" class="contact-form reveal">
+            <div class="form-group">
+              <label for="name">Adınız</label>
+              <input type="text" id="name" name="name" required placeholder="Adınızı girin">
+            </div>
+
+            <div class="form-group">
+              <label for="email">E-posta Adresiniz</label>
+              <input type="email" id="email" name="email" required placeholder="ornek@mail.com">
+            </div>
+
+            <div class="form-group">
+              <label for="message">Mesajınız</label>
+              <textarea id="message" name="message" required placeholder="Mesajınızı buraya yazın..."></textarea>
+            </div>
+
+            <button type="submit" class="button button-primary">
+              Mesajı Gönder <span>↗</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
 </body>
 </html>
